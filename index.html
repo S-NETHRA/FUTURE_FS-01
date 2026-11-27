@@ -1,380 +1,683 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Nethra</div>
-      <div>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Nethra S — Full-Stack Developer, AI Enthusiast, and Computer Science Engineering student at Sri Eshwar College of Engineering." />
+  <title>Nethra S | Full-Stack Developer &amp; AI Enthusiast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrapper">
+      <a href="#top" class="brand" aria-label="Nethra S Home">
+        Nethra S<span class="brand-dot">.</span>
+      </a>
+
+      <nav id="desktop-nav" aria-label="Primary navigation">
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
-          <li><a href="#experience">Skills</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#achievements">Achievements</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Nethra</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Skills</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="John Doe profile picture" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Nethra</h1>
-        <p class="section__text__p2">Passionate Learner</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/resume-example.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/nethra-s-318996314?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app '"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/S-NETHRA'"
-          />
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about-pic.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-          
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>B.E Bachelors Degree<br /></p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              I am a passionate and dedicated Computer Science student with a strong interest in software development,
-               problem-solving, and emerging technologies. I enjoy building practical applications, learning new programming languages, 
-               and collaborating in team projects. I have hands-on experience in C++, Python, Java, and SQL, and I am continuously 
-               improving my skills in areas like web development, data structures, and algorithms. I thrive in environments 
-               where I can challenge myself and contribute to meaningful projects. I am currently seeking opportunities to apply my skills 
-               in real-world scenarios and grow as a developer.
-
-
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Skills</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend </h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-             
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              
-             
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend </h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MongoDB</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Node JS</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              
-            </div>
-          </div>
-           <div class="details-container">
-            <h2 class="experience-sub-title">Coding </h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Python</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Java</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Notes Organiser</h2>
-            <p></p>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/S-NETHRA/SmartNotesOrganiser'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Leaflings - Plant Blog</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/nithyasri2007/visionary-vortex'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-4.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Finbot - Finance Guidance Chatbot</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/nithyasri2007/Finance_Bot'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      
-            <form action="https://formspree.io/f/xqabwpae" method="POST" class="contact-form">
-    <label for="name">Name:</label>
-    <input type="text" id="name" name="name" required>
-
-    <label for="email">Email:</label>
-    <input type="email" id="email" name="email" required>
-
-    <label for="message">Message:</label>
-    <textarea id="message" name="message" rows="5" required></textarea>
-
-    <button type="submit" class="btn btn-color-2">Send Message</button>
-  </form>
-        </div>   
-      </div>
-  <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:snethra0216@gmail.com">snethra0216@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/nethra-s-318996314?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app ">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
       </nav>
-      <p>Copyright &#169; 2025 Nethra. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+
+      <nav id="hamburger-nav" aria-label="Mobile navigation">
+        <button type="button" class="hamburger-icon" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="mobile-menu" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="menu-links" id="mobile-menu">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+          <li><a href="#achievements" onclick="toggleMenu()">Achievements</a></li>
+          <li><a href="#coding-profiles" onclick="toggleMenu()">Coding Profiles</a></li>
+          <li><a href="#certifications" onclick="toggleMenu()">Certifications</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Computer Science Student &bull; Class of 2028</p>
+          <h1 class="hero-title">Nethra S</h1>
+          <p class="hero-role">Full-Stack Developer | AI Enthusiast</p>
+          <p class="hero-summary">
+            B.E. Computer Science and Engineering student at Sri Eshwar College of
+            Engineering, building scalable full-stack web applications and multi-agent AI
+            systems with a strong foundation in algorithms and software engineering.
+          </p>
+
+          <div class="hero-actions">
+            <a href="./assets/Nethra_S_Resume.pdf" download="Nethra_S_Resume.pdf" class="btn btn-primary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume
+            </a>
+            <a href="#projects" class="btn btn-secondary">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com/S-NETHRA" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg class="social-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/nethra-s-318996314" target="_blank" rel="noopener noreferrer"
+              class="social-pill">
+              <svg class="social-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="./assets/profile-pic.png" alt="Portrait of Nethra S" class="portrait-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Background</p>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media">
+            <img src="./assets/about-pic.png" alt="Nethra S" class="about-img" />
+          </div>
+
+          <div class="about-body">
+            <div class="about-prose">
+              <p>
+                I am a Computer Science and Engineering undergraduate at
+                <strong>Sri Eshwar College of Engineering (2024–2028)</strong> with a deep
+                interest in <strong>full-stack development</strong>, <strong>Agentic AI</strong>,
+                and software engineering.
+              </p>
+              <p>
+                I enjoy designing clean, reliable applications end-to-end—from intuitive user
+                interfaces and RESTful APIs to multi-agent LLM workflows. Across hackathons,
+                internship work, and academic projects, I focus on structured problem-solving,
+                maintainable architecture, and effective team collaboration.
+              </p>
+            </div>
+
+            <div class="about-cards">
+              <article class="info-card">
+                <span class="info-card-label">Education</span>
+                <h3 class="info-card-title">B.E. Computer Science &amp; Engineering</h3>
+                <p class="info-card-meta">Sri Eshwar College of Engineering &bull; 2024–2028</p>
+              </article>
+              <article class="info-card">
+                <span class="info-card-label">Academic Standing</span>
+                <h3 class="info-card-title">CGPA: 8.3</h3>
+                <p class="info-card-meta">Cumulative GPA till IV Semester</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Capabilities</p>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Core languages, frameworks, databases, computer science fundamentals, and engineering tools.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group card">
+            <h3 class="skill-group-title">Languages</h3>
+            <ul class="tag-list">
+              <li class="tag">C</li>
+              <li class="tag">C++</li>
+              <li class="tag">Python</li>
+              <li class="tag">Java</li>
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="skill-group card">
+            <h3 class="skill-group-title">Frameworks &amp; Libraries</h3>
+            <ul class="tag-list">
+              <li class="tag">Spring Boot</li>
+              <li class="tag">React</li>
+              <li class="tag">Node.js</li>
+              <li class="tag">Express</li>
+            </ul>
+          </article>
+
+          <article class="skill-group card">
+            <h3 class="skill-group-title">Databases</h3>
+            <ul class="tag-list">
+              <li class="tag">SQL</li>
+              <li class="tag">MongoDB</li>
+            </ul>
+          </article>
+
+          <article class="skill-group card">
+            <h3 class="skill-group-title">Core Concepts</h3>
+            <ul class="tag-list">
+              <li class="tag">Data Structures</li>
+              <li class="tag">OOPS</li>
+              <li class="tag">DBMS</li>
+              <li class="tag">Computer Networks</li>
+            </ul>
+          </article>
+
+          <article class="skill-group card skill-group-wide">
+            <h3 class="skill-group-title">Developer Tools &amp; Platforms</h3>
+            <ul class="tag-list">
+              <li class="tag">VS Code</li>
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+              <li class="tag">Figma</li>
+              <li class="tag">Jupyter</li>
+              <li class="tag">Postman</li>
+              <li class="tag">Docker</li>
+              <li class="tag">GitHub Actions</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Selected Work</p>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Full-stack web platforms and multi-agent AI applications.
+          </p>
+        </div>
+
+        <div class="projects-layout">
+          <!-- Featured Project with Screenshot & Live Demo -->
+          <article class="project-card project-card-featured card">
+            <div class="project-media">
+              <img
+                src="./assets/learnpath-ai.png"
+                alt="LearnPath AI — AI-Powered Personalized Learning Path Recommender screenshot"
+                class="project-screenshot"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">Agentic AI</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">AI-Powered Personalized Learning Path Recommender</h3>
+              <p class="project-desc">
+                Multi-agent learning platform that profiles learners, assesses proficiency,
+                identifies skill gaps, generates phased learning paths, validates resources, and
+                assesses progress before unlocking subsequent modules.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li class="tech-chip">Agentic AI</li>
+                <li class="tech-chip">LLMs</li>
+                <li class="tech-chip">Python</li>
+                <li class="tech-chip">Recommendation Systems</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/S-NETHRA/LearnPath-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-ghost"
+                >
+                  GitHub
+                </a>
+                <a
+                  href="https://learnpath-ai-two.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary"
+                >
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <div class="projects-grid">
+            <!-- Project 2 -->
+            <article class="project-card card">
+              <div class="project-body">
+                <div class="project-meta-row">
+                  <span class="project-category">Full-Stack Web</span>
+                  <span class="project-year">2026</span>
+                </div>
+                <h3 class="project-title">Personalised Finance Tracker</h3>
+                <p class="project-desc">
+                  Full-stack application for tracking income, expenses, budgets, and savings goals
+                  with spending analytics, budget monitoring, and personalized financial insights.
+                </p>
+                <ul class="tech-list" aria-label="Technologies used">
+                  <li class="tech-chip">Next.js</li>
+                  <li class="tech-chip">TypeScript</li>
+                  <li class="tech-chip">PostgreSQL</li>
+                  <li class="tech-chip">Prisma</li>
+                  <li class="tech-chip">Tailwind CSS</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/S-NETHRA/Finance_Tracker"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-ghost"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card card">
+              <div class="project-body">
+                <div class="project-meta-row">
+                  <span class="project-category">Multi-Agent Systems</span>
+                  <span class="project-year">2026</span>
+                </div>
+                <h3 class="project-title">Industrial Multi-Agent Intelligence Platform</h3>
+                <p class="project-desc">
+                  Seven-agent decision pipeline for industrial energy, maintenance, safety,
+                  and financial decision workflows, integrating SCADA monitoring, battery
+                  optimization, and predictive maintenance.
+                </p>
+                <ul class="tech-list" aria-label="Technologies used">
+                  <li class="tech-chip">Python</li>
+                  <li class="tech-chip">LangGraph</li>
+                  <li class="tech-chip">LLMs</li>
+                  <li class="tech-chip">Redis</li>
+                  <li class="tech-chip">Neo4j</li>
+                  <li class="tech-chip">React</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/S-NETHRA/Ecopulse"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-ghost"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card card">
+              <div class="project-body">
+                <div class="project-meta-row">
+                  <span class="project-category">Internship Project</span>
+                  <span class="project-year">2026</span>
+                </div>
+                <h3 class="project-title">MERN Pharmacy E-commerce</h3>
+                <p class="project-desc">
+                  Developed during my Aptitude Guru internship. Features user and admin roles,
+                  medicine management, inventory, shopping cart, user management, and order
+                  processing via secure REST APIs.
+                </p>
+                <ul class="tech-list" aria-label="Technologies used">
+                  <li class="tech-chip">React</li>
+                  <li class="tech-chip">Node.js</li>
+                  <li class="tech-chip">Express</li>
+                  <li class="tech-chip">MongoDB</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/S-NETHRA/E-commerce-Pharmacy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-ghost"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERNSHIP EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Industry Exposure</p>
+          <h2 class="section-title">Internship Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">MERN Development Intern</h3>
+                <p class="timeline-org">Aptitude Guru</p>
+              </div>
+              <span class="timeline-period">2026</span>
+            </div>
+            <p class="timeline-summary">
+              Built the <strong>MERN Pharmacy E-commerce</strong> application using React,
+              Node.js, Express, and MongoDB—implementing user and admin role flows, medicine and
+              inventory management, cart functionality, user management, and order processing
+              backed by secure REST APIs.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ACHIEVEMENTS -->
+    <section id="achievements" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Recognition</p>
+          <h2 class="section-title">Achievements</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card card">
+            <span class="achievement-badge">Hackathon</span>
+            <h3>Finalist — Agentic AI Hackathon</h3>
+            <p>Reached the final round building multi-agent AI solutions.</p>
+          </article>
+
+          <article class="achievement-card card">
+            <span class="achievement-badge">Technical Paper</span>
+            <h3>Top 25 Finalist — Tamil Nadu Fire Commission</h3>
+            <p>Selected among the top 25 finalists in the Technical Paper Presentation.</p>
+          </article>
+
+          <article class="achievement-card card">
+            <span class="achievement-badge">Industry Program</span>
+            <h3>Selected — PayPal Career Academy</h3>
+            <p>Selected for the PayPal Career Academy program for engineering talent.</p>
+          </article>
+
+          <article class="achievement-card card">
+            <span class="achievement-badge">National Selection</span>
+            <h3>NXP Women in Technology Program</h3>
+            <p>Selected among 75 students across India for the NXP Women in Technology Program.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CODING PROFILES -->
+    <section id="coding-profiles" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Problem Solving</p>
+          <h2 class="section-title">Coding Profiles</h2>
+          <p class="section-subtitle">
+            Consistent algorithmic practice across competitive programming platforms.
+          </p>
+        </div>
+
+        <div class="profiles-grid">
+          <a href="https://leetcode.com/u/Nethra_s22/" target="_blank" rel="noopener noreferrer"
+            class="profile-card card">
+            <span class="profile-platform">LeetCode</span>
+            <strong class="profile-stat">180+ Problems</strong>
+            <span class="profile-link-text">View Profile &rarr;</span>
+          </a>
+
+          <a href="https://www.skillrack.com/faces/resume.xhtml?id=515007&key=f13a1f3ab7fd28bae454a7c418732bc3daa4080e" target="_blank"
+            rel="noopener noreferrer" class="profile-card card">
+            <span class="profile-platform">SkillRack</span>
+            <strong class="profile-stat">1400+ Problems</strong>
+            <span class="profile-link-text">View Profile &rarr;</span>
+          </a>
+
+          <a href="https://www.codechef.com/users/nethra_s22" target="_blank" rel="noopener noreferrer"
+            class="profile-card card">
+            <span class="profile-platform">CodeChef</span>
+            <strong class="profile-stat">250+ Problems</strong>
+            <span class="profile-link-text">View Profile &rarr;</span>
+          </a>
+
+          <a href="https://www.hackerrank.com/profile/nethra_s2024cse" target="_blank" rel="noopener noreferrer"
+            class="profile-card card">
+            <span class="profile-platform">HackerRank</span>
+            <strong class="profile-stat">Problem Solver Bronze</strong>
+            <span class="profile-link-text">View Profile &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CERTIFICATIONS -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Credentials</p>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+
+        <ul class="cert-grid">
+          <li>
+            <a
+              href="https://drive.google.com/file/d/1BfJfVTgfwNpbhmfsJbNzV2jECJcJU0Af/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-card card cert-link"
+            >
+              <div>
+                <h3 class="cert-title">Product and Brand Management</h3>
+                <p class="cert-issuer">NPTEL</p>
+              </div>
+              <span class="cert-year">2026</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://drive.google.com/file/d/1isjW5x_zE9QSBR8Nj-LQuHqhaVesk1cf/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-card card cert-link"
+            >
+              <div>
+                <h3 class="cert-title">Design Thinking – A Primer</h3>
+                <p class="cert-issuer">NPTEL</p>
+              </div>
+              <span class="cert-year">2026</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://drive.google.com/file/d/1FP9U_-dw6SRNhj7FKClkbAl8JFjOQqrI/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-card card cert-link"
+            >
+              <div>
+                <h3 class="cert-title">Java Student Explorer Badge</h3>
+                <p class="cert-issuer">Oracle</p>
+              </div>
+              <span class="cert-year">2025</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.hackerrank.com/certificates/cf81a8b0461c"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-card card cert-link"
+            >
+              <div>
+                <h3 class="cert-title">Database Management System Basics</h3>
+                <p class="cert-issuer">HackerRank</p>
+              </div>
+              <span class="cert-year">2025</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://drive.google.com/file/d/1VgPeypfUZ6Uy-8I5s5ieqclYwFOU5to8/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-card card cert-link"
+            >
+              <div>
+                <h3 class="cert-title">Mastering Data Structures and Algorithms using C and C++</h3>
+                <p class="cert-issuer">Udemy</p>
+              </div>
+              <span class="cert-year">2025</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://drive.google.com/file/d/1pgggHI_P7aLBCqbCx5067gRa5BqpFyGR/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cert-card card cert-link"
+            >
+              <div>
+                <h3 class="cert-title">Certificate for the Completion of C &amp; Cpp Training</h3>
+                <p class="cert-issuer">IIT Bombay</p>
+              </div>
+              <span class="cert-year">2024</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Get in Touch</p>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Open to software engineering internships, collaborative projects, and developer opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details card">
+            <h3 class="contact-details-title">Direct Channels</h3>
+            <p class="contact-details-note">
+              Reach out directly via email or connect on LinkedIn and GitHub.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:snethra0216@gmail.com" class="contact-value">
+                  snethra0216@gmail.com
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/nethra-s-318996314" target="_blank" rel="noopener noreferrer"
+                  class="contact-value">
+                  linkedin.com/in/nethra-s-318996314
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/S-NETHRA" target="_blank" rel="noopener noreferrer" class="contact-value">
+                  github.com/S-NETHRA
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form action="https://formspree.io/f/xqabwpae" method="POST" class="contact-form card" id="contact-form">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="contact-submit">
+              Send Message
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Nethra S. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
 </html>
